@@ -1,0 +1,160 @@
+.bot-box-2{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 15px;
+    height: calc(100vh - 40px);
+    margin: 20px 0px;
+    padding: 15px 20px;
+}
+
+.chatbot-main {
+    height: calc(100vh - 70px);
+}
+
+.grey-txt {
+    color: #C9C9C9;
+}
+.dark-bg {
+    background: #0B1919;
+}
+.sky-bg {
+    background: #F3F8F8;
+}
+.chatbot-left {
+    max-width: 200px;
+    width: 100%;
+    height: calc(100vh - 70px);
+    display: flex;
+    z-index: 2;
+}
+.chatbot-right {
+    width: calc(100% - 200px);
+    height: calc(100vh - 70px);
+}
+.msg-record-main {
+    margin: 14px 0;
+}
+.msg-record {
+    height: calc(100vh - 245px);
+    overflow: auto;
+}
+.msg-record::-webkit-scrollbar {
+    width: 7px;
+}
+.msg-record::-webkit-scrollbar-track {
+  background: #fff; 
+    border: 1px solid #018683;
+    border-radius: 50px;
+}
+.msg-record::-webkit-scrollbar-thumb {
+  background: #018683; 
+        border-radius: 50px;
+}
+.user {
+    border-top: 1px solid #475B5C;
+    padding-top: 15px;
+}
+.user-icon {
+    width: 40px;
+}
+.user-msg {
+    width: calc(100% - 54px);
+}
+.user-msg p:first-child {
+    margin-top: 0px;
+}
+.user-msg p {
+    margin-top: 10px;
+}
+.msg-send {
+    border: 2px solid rgba(11,25,25,0.4)
+}
+.msg-send .mic,
+.msg-send .send {
+    width: 18px
+}
+
+.msg-send input:focus {
+    outline: none
+}
+.msg-box {
+    height: calc(100vh - 150px);
+    overflow: auto;
+    padding-right: 10px
+}
+.msg-box::-webkit-scrollbar {
+    width: 7px;
+}
+.msg-box::-webkit-scrollbar-track {
+  background: #fff; 
+    border: 1px solid #018683;
+    border-radius: 50px;
+}
+.msg-box::-webkit-scrollbar-thumb {
+  background: #018683; 
+        border-radius: 50px;
+}
+
+.new-chat {
+    border: 1px solid #A6C7CA;
+}
+.test {
+    border: 1px solid red;
+    height: 100%;
+}
+.bs-opacity {
+    transition: all 0.3s;
+}
+.bs-opacity:hover {
+    opacity: 0.8;
+}
+.pointer {
+    cursor: pointer;
+}
+
+#stopButton,
+#playButton,
+#pauseButton,
+#resumeButton,
+#timer,
+#audioPlayert,
+.dots {
+    display: none;
+}
+
+#pauseButton,
+#resumeButton i{
+    color: #018683;
+}
+.dots i {
+    color: #adb5bd;
+    font-size: 10px;
+}
+button:focus {
+    outline: none;
+    border: none;
+}
+.msg-record {
+    height: calc(100vh - 283px);
+}
+@media screen and (max-width: 767px) {
+
+.chatbot-left {
+    display: none;
+    position: fixed;
+}
+.chatbot-right {
+    width: calc(100% - 0px);
+}
+}
+@media screen and (max-width: 420px){
+
+    .bot-box-2 {
+        padding: 15px 0px;
+    }
+    }
+@media screen and (min-width: 768px) {
+
+    .chatbot-left {
+        display: flex !important;
+    }
+    }
